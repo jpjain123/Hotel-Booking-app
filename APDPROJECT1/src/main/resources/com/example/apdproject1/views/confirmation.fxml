@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.geometry.Insets?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.apdproject1.controllers.ConfirmationController"
+           stylesheets="@../styles/styles.css"
+           styleClass="background">
+
+    <VBox spacing="25" alignment="CENTER" styleClass="card" maxWidth="500">
+
+        <ImageView fitWidth="100" fitHeight="100">
+            <image>
+                <!-- Optional: Add your confirmation tick icon -->
+                <!-- <Image url="@/images/confirmed.png"/> -->
+            </image>
+        </ImageView>
+
+        <Label text="Booking Confirmed!"
+               styleClass="header-title"/>
+
+        <Label fx:id="confirmationMessage"
+               wrapText="true"
+               styleClass="info-text" />
+
+        <Label fx:id="guestDetailsLabel"
+               wrapText="true"
+               styleClass="info-text" />
+
+        <Label fx:id="roomDetailsLabel"
+               wrapText="true"
+               styleClass="info-text" />
+
+        <Label fx:id="bookingIdLabel"
+               wrapText="true"
+               styleClass="info-text"/>
+
+
+        <Label text="Please visit the front desk to complete your check-in and receive your key."
+               wrapText="true"
+               styleClass="info-text"/>
+
+        <Button text="Back to Home"
+                onAction="#goToWelcome"
+                styleClass="primary-button"/>
+
+    </VBox>
+</StackPane>

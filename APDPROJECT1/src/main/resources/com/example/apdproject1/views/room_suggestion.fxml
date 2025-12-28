@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.apdproject1.controllers.RoomSuggestionController"
+           stylesheets="@../styles/styles.css"
+           styleClass="background">
+
+    <VBox spacing="25" alignment="CENTER" styleClass="card" maxWidth="600">
+        <Label text="Suggested Room(s)"
+               styleClass="header-title"/>
+
+        <Label fx:id="suggestionLabel"
+               text="Room suggestions based on your input will appear here."
+               wrapText="true"
+               styleClass="info-text"/>
+
+        <Label fx:id="priceEstimateLabel"
+               text="Estimated Price with Tax"
+               wrapText="true"
+               styleClass="price-text"/>
+
+        <HBox spacing="20" alignment="CENTER">
+            <Button text="← Back"
+                    onAction="#goBack"
+                    styleClass="secondary-button"/>
+
+            <Button text="Confirm Booking"
+                    onAction="#confirmBooking"
+                    styleClass="primary-button"/>
+        </HBox>
+    </VBox>
+</StackPane>

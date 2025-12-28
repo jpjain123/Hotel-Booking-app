@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.apdproject1.controllers.AdminLoginController"
+           stylesheets="@../styles/styles.css"
+           styleClass="admin-background">
+
+    <VBox spacing="20" alignment="CENTER" styleClass="admin-card" maxWidth="400">
+        <Label text="Admin Login Portal" styleClass="header-title"/>
+
+        <TextField fx:id="usernameField" promptText="Enter username" />
+        <PasswordField fx:id="passwordField" promptText="Enter password" />
+
+        <Label fx:id="errorLabel" text="" style="-fx-text-fill: red;" wrapText="true"/>
+
+        <Button text="Login" onAction="#handleLogin" styleClass="primary-button"/>
+    </VBox>
+</StackPane>

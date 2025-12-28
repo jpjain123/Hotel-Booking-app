@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.apdproject1.controllers.EditBookingController"
+      spacing="15" alignment="CENTER" maxWidth="500">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Edit Booking Details" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <HBox spacing="10">
+        <Label text="Guest Name:"/>
+        <TextField fx:id="guestNameField" prefWidth="250"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Phone:"/>
+        <TextField fx:id="phoneField" prefWidth="250"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Room Type:"/>
+        <ComboBox fx:id="roomTypeBox" prefWidth="250"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Adults:"/>
+        <Spinner fx:id="adultsSpinner" prefWidth="100"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Kids:"/>
+        <Spinner fx:id="kidsSpinner" prefWidth="100"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Total Price:"/>
+        <TextField fx:id="totalPriceField" prefWidth="150"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Tax:"/>
+        <TextField fx:id="taxField" prefWidth="150"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Final Price:"/>
+        <TextField fx:id="finalPriceField" prefWidth="150"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Check-In Date:"/>
+        <DatePicker fx:id="checkInDate" prefWidth="250"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Check-Out Date:"/>
+        <DatePicker fx:id="checkOutDate" prefWidth="250"/>
+    </HBox>
+
+    <Button fx:id="saveButton" text="Save Changes" onAction="#saveChanges"
+            style="-fx-background-color: #2c3e50; -fx-text-fill: white; -fx-font-weight: bold;"/>
+</VBox>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.apdproject1.controllers.GuestDetailsController"
+           stylesheets="@../styles/styles.css"
+           styleClass="background">
+
+    <VBox spacing="25" alignment="CENTER" styleClass="card" maxWidth="500">
+        <Label text="Guest Information"
+               styleClass="header-title"/>
+        <Label fx:id="roomSummaryLabel" style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+
+        <GridPane hgap="15" vgap="20">
+            <Label text="Title:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <ComboBox fx:id="titleComboBox" prefWidth="200" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+            <Label text="First Name:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextField fx:id="firstNameField" promptText="Enter first name"
+                       GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+            <Label text="Middle Name:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <TextField fx:id="middleNameField" promptText="Enter middle name (optional)"
+                       GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+            <Label text="Last Name:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <TextField fx:id="lastNameField" promptText="Enter last name"
+                       GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+            <Label text="City:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+            <TextField fx:id="cityField" promptText="Enter city"
+                       GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+            <Label text="Country:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+            <TextField fx:id="countryField" promptText="Enter country"
+                       GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+            <Label text="Province:" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+            <TextField fx:id="provinceField" promptText="Enter province"
+                       GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+            <Label text="Phone Number:" GridPane.rowIndex="7" GridPane.columnIndex="0"/>
+            <TextField fx:id="phoneField" promptText="Enter phone number"
+                       GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+
+            <Label text="Email Address:" GridPane.rowIndex="8" GridPane.columnIndex="0"/>
+            <TextField fx:id="emailField" promptText="Enter email"
+                       GridPane.rowIndex="8" GridPane.columnIndex="1"/>
+
+            <Label text="Address:" GridPane.rowIndex="9" GridPane.columnIndex="0"/>
+            <TextField fx:id="addressField" promptText="Enter address"
+                       GridPane.rowIndex="9" GridPane.columnIndex="1"/>
+        </GridPane>
+
+        <HBox spacing="20" alignment="CENTER">
+            <Button text="← Back"
+                    onAction="#goBack"
+                    styleClass="secondary-button"/>
+            <Button text="Continue →"
+                    onAction="#submitGuestDetails"
+                    styleClass="primary-button"/>
+        </HBox>
+    </VBox>
+</StackPane>

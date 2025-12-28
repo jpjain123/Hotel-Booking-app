@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.apdproject1.controllers.BillingController">
+
+    <top>
+        <Label text="Billing and Check-Out"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"
+               BorderPane.alignment="CENTER"/>
+    </top>
+
+    <center>
+        <GridPane hgap="15" vgap="15" alignment="CENTER">
+            <padding><Insets top="30" right="30" bottom="30" left="30"/></padding>
+
+            <Label text="Reservation ID:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="reservationIdField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+            <Label text="Amount:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <Label fx:id="amountLabel" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+            <Label text="Tax:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <Label fx:id="taxLabel" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+            <Label text="Discount (%):" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <TextField fx:id="discountField" promptText="0 - 100" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+            <Label text="Total Amount:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+            <Label fx:id="totalAmountLabel" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+            <Button text="Apply Discount"
+                    onAction="#applyDiscount"
+                    style="-fx-font-size: 12px;"
+                    GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+
+            <Button text="Print Bill"
+                    onAction="#printBill"
+                    style="-fx-font-size: 12px;"
+                    GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+            <Button text="Confirm Check-Out"
+                    onAction="#confirmCheckout"
+                    style="-fx-font-size: 14px; -fx-padding: 6 20;"
+                    GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+        </GridPane>
+    </center>
+</BorderPane>

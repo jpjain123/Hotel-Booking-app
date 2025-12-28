@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.apdproject1.controllers.FeedbackAdminController"
+      spacing="15" alignment="CENTER" styleClass="card" maxWidth="700">
+
+    <Label text="All Guest Feedbacks" styleClass="header-title"/>
+
+    <TableView fx:id="feedbackTable" prefHeight="400">
+        <columns>
+            <TableColumn fx:id="idCol" text="Feedback ID" prefWidth="100"/>
+            <TableColumn fx:id="bookingIdCol" text="Booking ID" prefWidth="100"/>
+            <TableColumn fx:id="ratingCol" text="Rating" prefWidth="100"/>
+            <TableColumn fx:id="commentCol" text="Comment" prefWidth="400"/>
+        </columns>
+    </TableView>
+
+    <Button text="← Back to Dashboard" onAction="#goBack" styleClass="primary-button"/>
+</VBox>

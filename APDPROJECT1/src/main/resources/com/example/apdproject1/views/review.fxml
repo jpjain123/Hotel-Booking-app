@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.apdproject1.controllers.ReviewController"
+           stylesheets="@../styles/styles.css"
+           styleClass="background">
+
+    <VBox spacing="20" alignment="CENTER" styleClass="card" maxWidth="500">
+
+        <Label text="Review Your Booking" styleClass="header-title"/>
+
+        <Label fx:id="guestDetailsLabel" styleClass="info-text" wrapText="true" />
+        <Label fx:id="roomDetailsLabel" styleClass="info-text" wrapText="true" />
+
+        <Label text="Please confirm the above details before continuing." wrapText="true" />
+
+        <HBox spacing="20" alignment="CENTER">
+            <Button text="← Back"
+                    onAction="#goBack"
+                    styleClass="secondary-button"/>
+            <Button text="Confirm Booking"
+                    onAction="#confirmBooking"
+                    styleClass="primary-button"/>
+        </HBox>
+    </VBox>
+</StackPane>

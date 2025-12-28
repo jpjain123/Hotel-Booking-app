@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.apdproject1.controllers.FeedbackController"
+           stylesheets="@../styles/styles.css"
+           styleClass="background">
+
+    <VBox alignment="CENTER" spacing="25" maxWidth="500" styleClass="card">
+
+        <!-- Padding is now applied using <padding> element -->
+        <padding>
+            <Insets top="20" right="20" bottom="20" left="20"/>
+        </padding>
+
+        <!-- Back Button -->
+        <HBox alignment="TOP_LEFT" prefWidth="500">
+            <Button text="← Back" onAction="#goBack"/>
+        </HBox>
+
+        <Label text="We’d Love Your Feedback!" styleClass="header-title"/>
+
+        <Label text="Enter Booking ID:" styleClass="label"/>
+        <TextField fx:id="bookingIdField" promptText="Enter your Booking ID" />
+        <Label fx:id="errorLabel" text="" style="-fx-text-fill: red;" />
+
+        <Label text="How was your stay?" styleClass="subtitle"/>
+
+        <TextArea fx:id="commentField"
+                  promptText="Write your feedback here..."
+                  wrapText="true"
+                  prefRowCount="5"
+                  prefWidth="350"
+                  styleClass="input-area"/>
+
+        <Label text="Rate your experience:" styleClass="label"/>
+
+        <Slider fx:id="ratingSlider"
+                min="1" max="5" value="3"
+                majorTickUnit="1" minorTickCount="0"
+                snapToTicks="true"
+                showTickLabels="true"
+                showTickMarks="true"
+                blockIncrement="1"/>
+
+        <Button text="Submit Feedback"
+                onAction="#submitFeedback"
+                styleClass="primary-button"/>
+
+        <Label fx:id="thankYouLabel" text=""
+               style="-fx-font-size: 14px; -fx-text-fill: green;"/>
+
+    </VBox>
+</StackPane>
